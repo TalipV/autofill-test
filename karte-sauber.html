@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Karte, sauber gekennzeichnet</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Karte, sauber gekennzeichnet</h1><p class="hint">Testkarte wählen</p>
+<form class="case">
+<div class="field"><label for="ccname">Karteninhaber</label><input type="text" id="ccname" name="ccname" autocomplete="cc-name"></div>
+<div class="field"><label for="cardnumber">Kartennummer</label><input type="text" id="cardnumber" name="cardnumber" autocomplete="cc-number"></div>
+<div class="field"><label for="ccexp">Gültig bis (MM/JJ)</label><input type="text" id="ccexp" name="ccexp" placeholder="MM/YY" autocomplete="cc-exp"></div>
+<div class="field"><label for="cvc">Prüfnummer</label><input type="text" id="cvc" name="cvc" autocomplete="cc-csc"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="karte-ohne.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "karte-sauber", "neg": false, "f": [["Karteninhaber", "holder", "ccname"], ["Kartennummer", "card", "cardnumber"], ["Gültig bis (MM/JJ)", "exp", "ccexp"], ["Prüfnummer", "cvv", "cvc"]]};</script><script src="app.js"></script></body></html>

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login mit autocomplete=&quot;off&quot;</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Login mit autocomplete=&quot;off&quot;</h1><p class="hint">Login 1 oder Login 2 wählen</p>
+<form class="case">
+<div class="field"><label for="user">E-Mail</label><input type="text" id="user" name="user" autocomplete="off"></div>
+<div class="field"><label for="pw">Passwort</label><input type="password" id="pw" name="pw" autocomplete="off"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="login-ohne-form.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "login-aus", "neg": false, "f": [["E-Mail", "user", "user"], ["Passwort", "pass", "pw"]]};</script><script src="app.js"></script></body></html>

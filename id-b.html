@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vor- und Nachname aus dem vollen Namen</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Vor- und Nachname aus dem vollen Namen</h1><p class="hint">Identität B wählen</p>
+<form class="case">
+<div class="field"><label for="firstName">Vorname</label><input type="text" id="firstName" name="firstName" autocomplete="given-name"></div>
+<div class="field"><label for="lastName">Nachname</label><input type="text" id="lastName" name="lastName" autocomplete="family-name"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="id-hausnr.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "id-b", "neg": false, "f": [["Vorname", "firstB", "firstName"], ["Nachname", "lastB", "lastName"]]};</script><script src="app.js"></script></body></html>

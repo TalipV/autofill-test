@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>E-Mail zuerst, dann Passwort</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>E-Mail zuerst, dann Passwort</h1><p class="hint">Login 1 oder Login 2 wählen; nach der E-Mail auf „Weiter“ tippen</p>
+<form class="case">
+<div class="field"><label for="identifier">E-Mail</label><input type="email" id="identifier" name="identifier" autocomplete="username"></div>
+<button type="button" id="nextStep">Weiter</button>
+<div class="field step2"><label for="password">Passwort</label><input type="password" id="password" name="password" autocomplete="current-password"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="login-deutsch.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "login-zwei-schritte", "neg": false, "f": [["E-Mail", "user", "identifier"], ["Passwort", "pass", "password"]]};</script><script src="app.js"></script></body></html>

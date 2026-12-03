@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Straße und Hausnummer getrennt</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Straße und Hausnummer getrennt</h1><p class="hint">Identität A wählen</p>
+<form class="case">
+<div class="field"><label for="firstName">Vorname</label><input type="text" id="firstName" name="firstName"></div>
+<div class="field"><label for="street">Straße</label><input type="text" id="street" name="street"></div>
+<div class="field"><label for="houseNumber">Hausnummer</label><input type="text" id="houseNumber" name="houseNumber"></div>
+<div class="field"><label for="zip">PLZ</label><input type="text" id="zip" name="zip"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="karte-sauber.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "id-hausnr", "neg": false, "f": [["Vorname", "first", "firstName"], ["Straße", "street", "street"], ["Hausnummer", "no", "houseNumber"], ["PLZ", "zip", "zip"]]};</script><script src="app.js"></script></body></html>

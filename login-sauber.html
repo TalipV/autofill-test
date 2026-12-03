@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login, sauber gekennzeichnet</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Login, sauber gekennzeichnet</h1><p class="hint">Login 1 oder Login 2 wählen</p>
+<form class="case">
+<div class="field"><label for="email">E-Mail</label><input type="email" id="email" name="email" autocomplete="username"></div>
+<div class="field"><label for="password">Passwort</label><input type="password" id="password" name="password" autocomplete="current-password"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="login-ohne.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "login-sauber", "neg": false, "f": [["E-Mail", "user", "email"], ["Passwort", "pass", "password"]]};</script><script src="app.js"></script></body></html>

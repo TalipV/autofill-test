@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Einmalcode (TOTP)</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Einmalcode (TOTP)</h1><p class="hint">Login 1 wählen</p>
+<form class="case">
+<div class="field"><label for="otp">Code</label><input type="text" id="otp" name="otp" inputmode="numeric" autocomplete="one-time-code"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="reg-ein-pw.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "einmalcode", "neg": false, "f": [["Code", "totp", "otp"]]};</script><script src="app.js"></script></body></html>

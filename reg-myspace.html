@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wie Myspace: irreführende Feldnamen</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Wie Myspace: irreführende Feldnamen</h1><p class="hint">Identität A; Passwort: neues Passwort vorschlagen lassen</p>
+<form class="case">
+<div class="field"><label for="signupEmailFullName">Full Name</label><input type="text" id="signupEmailFullName" name="fullName"></div>
+<div class="field"><label for="signupEmailUsername">Username</label><input type="text" id="signupEmailUsername" name="username"></div>
+<div class="field"><label for="signupEmailPassword">Password</label><input type="password" id="signupEmailPassword" name="password"></div>
+<div class="field"><label for="signupEmailEmail">Email</label><input type="text" id="signupEmailEmail" name="email"></div>
+<div class="field"><label for="signupEmailZipcode">Zip Code</label><input type="text" id="signupEmailZipcode" name="zipcode"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="id-sauber.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "reg-myspace", "neg": false, "f": [["Full Name", "full", "signupEmailFullName"], ["Username", "any", "signupEmailUsername"], ["Password", "new", "signupEmailPassword"], ["Email", "email", "signupEmailEmail"], ["Zip Code", "zip", "signupEmailZipcode"]]};</script><script src="app.js"></script></body></html>

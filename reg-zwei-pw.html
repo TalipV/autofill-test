@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zwei Passwortfelder</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Zwei Passwortfelder</h1><p class="hint">Identität A; Passwort: neues Passwort vorschlagen lassen</p>
+<form class="case">
+<div class="field"><label for="email">E-Mail</label><input type="email" id="email" name="email" autocomplete="email"></div>
+<div class="field"><label for="password">Passwort</label><input type="password" id="password" name="password" autocomplete="new-password"></div>
+<div class="field"><label for="password2">Passwort wiederholen</label><input type="password" id="password2" name="password2" autocomplete="new-password"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="reg-obi.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "reg-zwei-pw", "neg": false, "f": [["E-Mail", "email", "email"], ["Passwort", "new", "password"], ["Passwort wiederholen", "new", "password2"]]};</script><script src="app.js"></script></body></html>

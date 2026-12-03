@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Karte ohne Kennzeichnung, Monat und Jahr getrennt</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Karte ohne Kennzeichnung, Monat und Jahr getrennt</h1><p class="hint">Testkarte wählen</p>
+<form class="case">
+<div class="field"><label for="kartennummer">Kartennummer</label><input type="text" id="kartennummer" name="kartennummer"></div>
+<div class="field"><label for="monat">Monat</label><input type="text" id="monat" name="monat" placeholder="MM"></div>
+<div class="field"><label for="jahr">Jahr</label><input type="text" id="jahr" name="jahr" placeholder="JJJJ"></div>
+<div class="field"><label for="cvv">CVV</label><input type="text" id="cvv" name="cvv"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="neg-suche.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "karte-ohne", "neg": false, "f": [["Kartennummer", "card", "kartennummer"], ["Monat", "mm", "monat"], ["Jahr", "yyyy", "jahr"], ["CVV", "cvv", "cvv"]]};</script><script src="app.js"></script></body></html>

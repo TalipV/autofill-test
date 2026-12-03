@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Adresse, deutsche Feldnamen</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Adresse, deutsche Feldnamen</h1><p class="hint">Identität A wählen</p>
+<form class="case">
+<div class="field"><label for="vorname">Vorname</label><input type="text" id="vorname" name="vorname"></div>
+<div class="field"><label for="nachname">Nachname</label><input type="text" id="nachname" name="nachname"></div>
+<div class="field"><label for="strasse">Straße und Hausnummer</label><input type="text" id="strasse" name="strasse"></div>
+<div class="field"><label for="plz">PLZ</label><input type="text" id="plz" name="plz"></div>
+<div class="field"><label for="ort">Ort</label><input type="text" id="ort" name="ort"></div>
+<div class="field"><label for="telefon">Telefon</label><input type="text" id="telefon" name="telefon"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="id-voll.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "id-deutsch", "neg": false, "f": [["Vorname", "first", "vorname"], ["Nachname", "last", "nachname"], ["Straße und Hausnummer", "addr", "strasse"], ["PLZ", "zip", "plz"], ["Ort", "city", "ort"], ["Telefon", "phone", "telefon"]]};</script><script src="app.js"></script></body></html>

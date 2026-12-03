@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wie OBI: alles in einem Formular</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Wie OBI: alles in einem Formular</h1><p class="hint">Identität A; Passwort: neues Passwort vorschlagen lassen</p>
+<form class="case">
+<div class="field"><label for="email-19898">E-Mail-Adresse*</label><input type="email" id="email-19898" name="email" autocomplete="username"></div>
+<div class="field"><label for="password-50717">Passwort*</label><input type="password" id="password-50717" name="password" autocomplete="new-password"></div>
+<div class="field"><label for="firstName-57900">Vorname*</label><input type="text" id="firstName-57900" name="firstName" autocomplete="given-name"></div>
+<div class="field"><label for="lastName-80624">Nachname*</label><input type="text" id="lastName-80624" name="lastName" autocomplete="family-name"></div>
+<div class="field"><label for="street-6354">Straße*</label><input type="text" id="street-6354" name="street"></div>
+<div class="field"><label for="streetNo-80289">Hausnummer*</label><input type="text" id="streetNo-80289" name="streetNo"></div>
+<div class="field"><label for="zip-55737">PLZ*</label><input type="text" id="zip-55737" name="zip"></div>
+<div class="field"><label for="city-79643">Ort*</label><input type="text" id="city-79643" name="city"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="reg-myspace.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "reg-obi", "neg": false, "f": [["E-Mail-Adresse*", "email", "email-19898"], ["Passwort*", "new", "password-50717"], ["Vorname*", "first", "firstName-57900"], ["Nachname*", "last", "lastName-80624"], ["Straße*", "street", "street-6354"], ["Hausnummer*", "no", "streetNo-80289"], ["PLZ*", "zip", "zip-55737"], ["Ort*", "city", "city-79643"]]};</script><script src="app.js"></script></body></html>

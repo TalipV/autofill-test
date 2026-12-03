@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nur ein Namensfeld</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p><a href="./">‹ Alle Fälle</a></p><h1>Nur ein Namensfeld</h1><p class="hint">Identität A wählen</p>
+<form class="case">
+<div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name"></div>
+<div class="field"><label for="company">Firma</label><input type="text" id="company" name="company" autocomplete="organization"></div>
+<div class="field"><label for="country">Land</label><input type="text" id="country" name="country" autocomplete="country-name"></div>
+</form>
+<p id="noteRow"><label><input type="checkbox" id="noOffer"> Pass hat gar keinen Vorschlag gezeigt</label></p>
+<button type="button" id="check">Prüfen</button>
+<div id="out"></div><p><a class="next" href="id-b.html">Nächster Fall ›</a></p></main>
+<script>const CASE={"id": "id-voll", "neg": false, "f": [["Name", "full", "name"], ["Firma", "org", "company"], ["Land", "country", "country"]]};</script><script src="app.js"></script></body></html>
