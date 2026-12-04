@@ -57,12 +57,13 @@ function initCase() {
   const next = document.getElementById('nextStep');
   const later = document.querySelectorAll('.step2');
   if (next) {
-    later.forEach(e => e.classList.add('hidden'));
+    // like real two-step logins: the password field only exists after "Weiter"
+    const parent = later[0].parentNode;
+    later.forEach(e => e.remove());
     next.addEventListener('click', () => {
       document.querySelector('.field').classList.add('hidden');
       next.classList.add('hidden');
-      later.forEach(e => e.classList.remove('hidden'));
-      later[0].querySelector('input').focus();
+      later.forEach(e => parent.insertBefore(e, next));
     });
   }
   document.getElementById('check').addEventListener('click', async () => {
