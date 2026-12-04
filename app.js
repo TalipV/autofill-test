@@ -45,6 +45,14 @@ const NAMES = { ok: 'richtig', leer: 'leer', falsch: 'FALSCH', alt: 'altes Passw
 const el = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
 
 function initCase() {
+  // Android asks the password manager at most about 10 times per browser tab, then never again until the
+  // tab is closed. Count the cases opened in this tab and warn before that limit is reached.
+  let opened = 1;
+  try { opened = Number(sessionStorage.getItem('opened') || 0) + 1; sessionStorage.setItem('opened', String(opened)); } catch { }
+  if (opened > 3) {
+    const warn = el('p', 'Bitte zuerst diesen Tab ganz schließen und die Seite neu öffnen: Android fragt die Passwort-App pro Tab nur etwa 10-mal.', 'falsch');
+    document.querySelector('h1').after(warn);
+  }
   document.querySelector('.case').addEventListener('submit', e => e.preventDefault());
   const next = document.getElementById('nextStep');
   const later = document.querySelectorAll('.step2');
@@ -86,6 +94,7 @@ function initCase() {
 }
 
 function initIndex() {
+  try { sessionStorage.removeItem('opened'); } catch { }
   const all = store.get();
   const sum = {};
   const lines = [];
